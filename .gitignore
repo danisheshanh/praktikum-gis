@@ -1,0 +1,9 @@
+_pycache_/
+ *.pyc
+ .env
+ *.tif
+ *.img
+ data/raw/
+ output/
+ .DS_Store
+ Thumbs.db
